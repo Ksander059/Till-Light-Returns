@@ -3,7 +3,7 @@ using UnityEngine;
 public class Bullet : MonoBehaviour
 {
     [SerializeField] private float speed = 12f;
-    [SerializeField] private float damage = 10f; // Урон пули
+    [SerializeField] private float damage = 10f; // пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
     [SerializeField] private float lifeTime = 3f;
     [SerializeField] private Rigidbody2D rb;
 
@@ -16,17 +16,19 @@ public class Bullet : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        // Игнорируем игрока и другие пули
+        // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ
         if (collision.CompareTag("Player") || collision.CompareTag("Bullet")) return;
 
-        // Проверяем, есть ли у объекта скрипт здоровья
+        if (collision.CompareTag("RoomZone")) return;
+
+        // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅ пїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
         EnemyHealth enemy = collision.GetComponent<EnemyHealth>();
         if (enemy != null)
         {
             enemy.TakeDamage(damage);
         }
 
-        // Уничтожаем пулю при попадании
+        // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
         Destroy(gameObject);
     }
 }

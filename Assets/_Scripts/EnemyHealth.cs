@@ -47,5 +47,6 @@ public class EnemyHealth : MonoBehaviour
     private void Die()
     {
         Destroy(gameObject);
+        if (KillQuest.Instance != null) KillQuest.Instance.RegisterKill();
     }
 }

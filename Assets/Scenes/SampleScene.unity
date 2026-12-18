@@ -1408,7 +1408,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1847668118}
-  - component: {fileID: 1847668117}
+  - component: {fileID: 1847668121}
   m_Layer: 0
   m_Name: RoomManager
   m_TagString: Rooms
@@ -1416,24 +1416,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1847668117
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1847668116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9d4210d8d14be69459eb2f2d74c39b18, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  bottomRooms:
-  - {fileID: 3912591416224550074, guid: 891f53839961de7498fe321d30e9e5a9, type: 3}
-  topRooms: []
-  leftRooms: []
-  rightRooms: []
-  closedRoom: {fileID: 0}
 --- !u!4 &1847668118
 Transform:
   m_ObjectHideFlags: 0
@@ -1449,6 +1431,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1847668121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1847668116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 215b180f9fecf2a41a44655ea49ec701, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  startRoom: {fileID: 10963092290966428, guid: faad85880e82dfa48ac8f61f31636e1f, type: 3}
+  bossRoom: {fileID: 10963092290966428, guid: c41cc37fee770434193bfc350a7fa3b8, type: 3}
+  combatRooms: []
+  chestRooms: []
+  shopRooms: []
+  otherRooms: []
+  minMiddleRooms: 4
+  maxMiddleRooms: 7
+  roomSpacing: 24
+  bossExtraSpacing: 8
 --- !u!1 &1864461005
 GameObject:
   m_ObjectHideFlags: 0
